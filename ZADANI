@@ -1,0 +1,23 @@
+Zásady pro vypracování
+K řešení použijte programovací jazyk Python 3 a SAT solver Glucose 4.2. Nepoužívejte žádné knihovny, které umí převádět formule do CNF apod.
+
+Naprogramujte skript, který:
+
+na vstupu přijme instanci problému (buď parametry, nebo cestu k souboru popisujícímu instanci, případně kombinaci obojího),
+zakóduje tuto instanci do SAT ve formátu DIMACS CNF,
+zavolá na CNF formuli SAT solver Glucose,
+dekóduje nalezené ohodnocení proměnných (existuje-li) zpět na řešení daného problému,
+toto řešení vypíše v nějakém rozumném, člověkem čitelném formátu.
+Skript navíc volitelně vypíše zkonstruovanou CNF formuli v DIMACS CNF formátu, a statistiky o průběhu řešení SAT solveru.
+K řešení přiložte několik instancí, a to alespoň:
+
+malou, člověkem analyzovatelnou splnitelnou instanci,
+malou, člověkem analyzovatelnou nesplnitelnou instanci (existuje-li),
+splnitelnou instanci, která poběží netriviálně dlouho (alespoň 10s), pokud se Vám ji nepodaří nalézt, popište vaše snažení.
+Dále musí být součástí řešení soubor README.md se stručnou dokumentací obsahující:
+
+přesný popis problému, který řešíte (parametry, rozhodovací proměnné, constrainty, aj.)
+popis Vámi zvoleného zakódování do CNF, případně jeho alternativ
+uživatelská dokumentace vašeho skriptu (vč. popisu formátu vstupu, a také výstupu není-li zřejmý)
+popis přiložených instancí
+popis experimentů, které jste prováděli (např. jak velké instance dokáže váš skript vyřešit v rozumném čase?)
